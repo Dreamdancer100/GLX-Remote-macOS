@@ -86,6 +86,102 @@ Fragt macOS danach, ob GLX Remote neu gestartet werden soll, wähle "Beenden & e
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+GLX Remote macOS (im Shop: **GLX macOS Remote Basis**) ist beides in einer App: Du steuerst andere Geräte von deinem Mac aus, und du kannst dir auf demselben Mac selbst helfen lassen.
+
+### 🖥️ Diese Geräte steuerst du
+
+| Gerät | Was du dafür brauchst |
+|---|---|
+| Windows-PC | GLX Remote Windows, GLX Remote Client oder GLX Remote Quick auf dem PC |
+| Mac | GLX Remote macOS oder der kostenlose GLX Remote macOS Client |
+| Android-Handy und Tablet | App GLX Remote Android mit eingeschalteter Bedienungshilfe "GLX Remote Steuerung" |
+| Android TV / Google TV | App GLX Remote TV, mit Fernbedienung auf dem Bildschirm (Form für Homatics, Philips und allgemeines Android TV) |
+
+### 🔌 Verbindung
+
+- **GLX-ID** (9 Ziffern) oder **IP-Adresse** eingeben, dann das Passwort der Gegenseite
+- **Heimnetz:** direkte Verbindung über TCP 47810, Geräte werden über UDP 47811 gefunden
+- **Internet:** über den GLX-Server mit TLS
+- **Immer Ende-zu-Ende verschlüsselt:** ECDH und AES-256-GCM, das Passwort ist an den Schlüsseltausch gebunden
+- Ohne festes Passwort muss die Gegenseite die Anfrage erst erlauben (bis zu 60 Sekunden)
+
+### ⭐ Meine Geräte
+
+- Jedes Gerät, mit dem du einmal verbunden warst, steht als Karte da: eigener Name, Gerätetyp, Vorschaubild, grüner Punkt bei "online"
+- Passwort auf Wunsch im **Schlüsselbund** des Macs gespeichert, danach reicht ein Doppelklick
+- Umbenennen, Passwort ändern, Gerät entfernen
+
+### 🪟 Das Sitzungsfenster
+
+| Knopf | Was er macht |
+|---|---|
+| Anzeige | Bildqualität **Schnell, Mittel, Hoch**, 5 bis 30 Bilder pro Sekunde, Monitor wählen, Bildgröße |
+| Tasten | Tastenkombinationen, die macOS sonst selbst abfangen würde (Liste unten) |
+| Dateien | Ordner der Gegenseite durchsuchen, herunterladen und hochladen |
+| Ausschnitt | Bildausschnitt markieren, mit Pfeilen, Rahmen und Text versehen, speichern oder senden |
+| Sprechen / Ton | Mikrofon an und aus, Lautstärke der Gegenseite |
+| Chat | Seitenleiste mit Nachrichten |
+| Optionen | Steuern an/aus, Zwischenablage abgleichen, Infofenster bei der Gegenseite |
+| Neu laden (F5), Vollbild (F11), Trennen | frisches Bild und alle Tasten los, Vollbild, Sitzung beenden |
+
+Das Bild kommt als flüssiger **Videostrom (H.264)**. Eine Anzeige zeigt die aktuelle Verbindungsgeschwindigkeit.
+
+<details>
+<summary><b>Alle Tastenkombinationen im Menü Tasten anzeigen</b></summary>
+
+**Für Windows-PCs (14):** Windows-Taste (Startmenü), Alt+Tab, Strg+Umschalt+Esc (Task-Manager), Win+D (Desktop), Win+E (Explorer), Win+R (Ausführen), Win+I (Einstellungen), Win+X (Schnellmenü), Win+Umschalt+S (Ausschnitt), Druck (Bildschirmfoto), Win+V (Zwischenablage-Verlauf), Win+. (Emojis), Alt+F4 (Fenster schließen), Win+L (PC sperren)
+
+**Für Macs (14):** ⌘-Tab, ⌘-Leertaste (Spotlight), ctrl-↑ (Mission Control), ctrl-↓ (Fenster des Programms), ⌘-F3 (Schreibtisch), ⌘-⌥-Leertaste (Finder-Suche), ⌘-W, ⌘-H, ⌘-Q, ⌘-⌥-Esc (Sofort beenden), ⌘-⇧-3 und ⌘-⇧-4 (Bildschirmfoto), ⌘-, (Einstellungen des Programms), ctrl-⌘-Q (Mac sperren)
+
+**Für Android (14):** Benachrichtigungen, Schnelleinstellungen, Ausschalten-Menü, Bildschirmfoto, Lauter, Leiser, Ton aus/an, Wiedergabe/Pause, Nächster Titel, Vorheriger Titel, Stopp, Zuletzt benutzte Apps, Zurück, Startseite
+
+</details>
+
+### ⌨️ Mac-Tastatur an Windows
+
+- ⌘ wirkt wahlweise wie **Strg** (⌘C, ⌘V, ⌘Z wie Strg+C, Strg+V, Strg+Z) oder als Windows-Taste
+- ⌥ wird zu Alt, ctrl bleibt Strg
+- Bei einem Mac als Gegenstelle bleiben alle Tasten, wie sie sind
+
+### 🤝 Selbst Hilfe bekommen
+
+- Eigene GLX-ID und Passwort im Fenster, neues Passwort per Klick
+- Anfragen mit **Erlauben / Ablehnen**, Infofenster mit Chat und Trennen-Knopf während der Sitzung
+- **Unbeaufsichtigter Zugriff:** festes Passwort (mindestens 8 Zeichen, im Schlüsselbund), Start beim Anmelden, der Mac bleibt dabei wach
+- Einmalig zwei Freigaben von macOS: **Bildschirmaufnahme** und **Bedienungshilfen**, der Knopf "Freigeben" öffnet genau die richtige Seite
+- Schwarzbild-Erkennung: Sind die ersten Bilder schwarz, bekommt der Helfer eine Nachricht und am Mac wird "Neu starten" angeboten
+- Empfangene Dateien landen in Downloads/GLX Remote
+
+### ☁️ GLX Cloud (neu in 0.2.6)
+
+- In den Einstellungen Adresse der eigenen GLX Cloud und Kopplungscode eingeben, dann "Verknüpfen"
+- Danach steht der Mac im Menü der Cloud. Verwalter steuern ihn direkt im Browser, zum Beispiel im GLX Browser, ohne GLX-ID und Kennwort
+- Jede Anfrage aus der Cloud bringt einen Ausweis mit, den der Mac prüft: nur für Verwalter, nur für diesen Mac, nur einmal und nur kurz gültig
+- "Trennen" löst die Verknüpfung jederzeit
+
+### ⚙️ Einstellungen
+
+- **12 Designs:** GLX Neon, Dunkel, Hell, Schwarz, Ozean, Wald, Abendrot, Rubin, Sand, Lavendel, Silbermuschel, Hoher Kontrast
+- **Sprachen:** Deutsch und Englisch
+- Vorgaben für neue Sitzungen: Bildqualität, Bilder pro Sekunde, Vollbild, Chat-Seitenleiste offen
+- Anzeigename, Ordner für empfangene Dateien und Screenshots, Mikrofon und Lautsprecher
+- Alle Einstellungen, Geräte und Vorschaubilder als **ZIP sichern und wiederherstellen** (Passwörter bleiben im Schlüsselbund)
+- Updates von glx-tools.de, geprüft per Unterschrift und Prüfsumme
+- Hilfe-Seite im Programm, Hinweise an allen Knöpfen, Menüleisten-Symbol, Sitzungsprotokoll
+
+### 🔗 Passt zusammen mit
+
+- **GLX Remote Windows**: gleiche Oberfläche und gleiche Verbindungstechnik, Windows-PCs und Macs steuern sich gegenseitig
+- **GLX Remote macOS Client**: kostenloser Empfänger für Macs, die nur Hilfe bekommen sollen
+- **GLX Remote Android** und **GLX Remote Android TV**: Handys, Tablets und Fernseher vom Mac aus steuern
+- **GLX Cloud**: den Mac aus der eigenen Cloud im Browser steuern
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Systemanforderungen
 
 - macOS 13 Ventura oder neuer

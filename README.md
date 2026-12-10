@@ -86,6 +86,102 @@ If macOS asks whether to restart GLX Remote, choose "Quit & Reopen". Both permis
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+GLX Remote macOS (in the shop: **GLX macOS Remote Basis**) is both in one app: you control other devices from your Mac, and you can get help on the same Mac yourself.
+
+### 🖥️ Devices you can control
+
+| Device | What it needs |
+|---|---|
+| Windows PC | GLX Remote Windows, GLX Remote Client or GLX Remote Quick on the PC |
+| Mac | GLX Remote macOS or the free GLX Remote macOS Client |
+| Android phone and tablet | GLX Remote Android app with the accessibility service "GLX Remote Steuerung" turned on |
+| Android TV / Google TV | GLX Remote TV app, with an on-screen remote (shaped for Homatics, Philips and generic Android TV) |
+
+### 🔌 Connection
+
+- Enter the **GLX ID** (9 digits) or an **IP address**, then the password of the other side
+- **Home network:** direct connection over TCP 47810, devices are found over UDP 47811
+- **Internet:** through the GLX server with TLS
+- **Always end-to-end encrypted:** ECDH and AES-256-GCM, the password is bound to the key exchange
+- Without a fixed password the other side has to allow the request first (up to 60 seconds)
+
+### ⭐ My devices
+
+- Every device you were connected to appears as a card: your own name, device type, preview picture, green dot when online
+- Password optionally stored in the Mac **keychain**, then a double-click is enough
+- Rename, change password, remove device
+
+### 🪟 The session window
+
+| Button | What it does |
+|---|---|
+| Display | Picture quality **Fast, Medium, High**, 5 to 30 frames per second, choose monitor, picture size |
+| Keys | Key combinations macOS would otherwise catch itself (list below) |
+| Files | Browse folders on the other side, download and upload |
+| Snip | Mark an area, add arrows, boxes and text, save or send it |
+| Talk / Sound | Microphone on and off, volume of the other side |
+| Chat | Side panel with messages |
+| Options | Control on/off, shared clipboard, info window on the other side |
+| Reload (F5), Full screen (F11), Disconnect | Fresh picture and all keys released, full screen, end the session |
+
+The picture arrives as a smooth **video stream (H.264)**. A display shows the current connection speed.
+
+<details>
+<summary><b>Show all key combinations in the Keys menu</b></summary>
+
+**For Windows PCs (14):** Windows key (Start menu), Alt+Tab, Ctrl+Shift+Esc (Task Manager), Win+D (desktop), Win+E (Explorer), Win+R (Run), Win+I (Settings), Win+X (quick menu), Win+Shift+S (snip), Print (screenshot), Win+V (clipboard history), Win+. (emojis), Alt+F4 (close window), Win+L (lock PC)
+
+**For Macs (14):** ⌘-Tab, ⌘-Space (Spotlight), control-↑ (Mission Control), control-↓ (app windows), ⌘-F3 (desktop), ⌘-⌥-Space (Finder search), ⌘-W, ⌘-H, ⌘-Q, ⌘-⌥-Esc (force quit), ⌘-⇧-3 and ⌘-⇧-4 (screenshot), ⌘-, (app settings), control-⌘-Q (lock Mac)
+
+**For Android (14):** notifications, quick settings, power menu, screenshot, volume up, volume down, mute, play/pause, next track, previous track, stop, recent apps, back, home
+
+</details>
+
+### ⌨️ Mac keyboard on Windows
+
+- ⌘ acts either like **Ctrl** (⌘C, ⌘V, ⌘Z like Ctrl+C, Ctrl+V, Ctrl+Z) or as the Windows key
+- ⌥ becomes Alt, control stays Ctrl
+- With a Mac on the other side all keys stay as they are
+
+### 🤝 Getting help yourself
+
+- Your own GLX ID and password in the window, new password with one click
+- Requests with **Allow / Decline**, info window with chat and disconnect button during the session
+- **Unattended access:** fixed password (at least 8 characters, in the keychain), start at login, the Mac stays awake
+- Two macOS permissions, once: **Screen Recording** and **Accessibility**, the "Grant" button opens exactly the right page
+- Black screen detection: if the first pictures are black, the helper gets a message and the Mac offers "Restart"
+- Received files go to Downloads/GLX Remote
+
+### ☁️ GLX Cloud (new in 0.2.6)
+
+- In the settings enter the address of your own GLX Cloud and a pairing code, then "Link"
+- The Mac then appears in the Cloud menu. Administrators control it right in the browser, for example in GLX Browser, without GLX ID and password
+- Every request from the Cloud carries a pass that the Mac checks: administrators only, this Mac only, single use and short-lived
+- "Disconnect" removes the link at any time
+
+### ⚙️ Settings
+
+- **12 designs:** GLX Neon, Dark, Light, Black, Ocean, Forest, Sunset, Ruby, Sand, Lavender, Silver shell, High contrast
+- **Languages:** German and English
+- Defaults for new sessions: picture quality, frames per second, full screen, chat side panel open
+- Display name, folders for received files and screenshots, microphone and speakers
+- **Back up and restore** all settings, devices and previews as a ZIP (passwords stay in the keychain)
+- Updates from glx-tools.de, checked by signature and checksum
+- Help page in the app, tooltips on every button, menu bar icon, session log
+
+### 🔗 Works together with
+
+- **GLX Remote Windows**: same interface and same connection technology, Windows PCs and Macs control each other
+- **GLX Remote macOS Client**: free receiver for Macs that only need to get help
+- **GLX Remote Android** and **GLX Remote Android TV**: control phones, tablets and TVs from your Mac
+- **GLX Cloud**: control the Mac from your own cloud in the browser
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - macOS 13 Ventura or newer
