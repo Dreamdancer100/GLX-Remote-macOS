@@ -21,6 +21,12 @@
 
 ---
 
+## 📸 Bildschirmfotos
+
+<p align="center">
+<a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="Diesen Mac freigeben oder ein anderes Gerät per GLX-ID und Passwort fernsteuern" title="Diesen Mac freigeben oder ein anderes Gerät per GLX-ID und Passwort fernsteuern"></a>
+</p>
+
 ## 📖 Über GLX Remote macOS
 
 ### Hilfe für deinen Mac, ganz einfach

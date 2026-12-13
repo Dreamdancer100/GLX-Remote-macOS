@@ -21,6 +21,12 @@
 
 ---
 
+## 📸 Screenshots
+
+<p align="center">
+<a href="screenshots/01.png"><img src="screenshots/01.png" width="49%" alt="Share this Mac or control another device with GLX-ID and password" title="Share this Mac or control another device with GLX-ID and password"></a>
+</p>
+
 ## 📖 About GLX Remote macOS
 
 ### Help for your Mac, made easy
